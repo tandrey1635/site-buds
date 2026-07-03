@@ -8,6 +8,7 @@
 	@media (max-width: 676px)
 		padding-top: 150px
 	&__wrapper
+		width: fit-content
 		margin-top: 64px
 		display: flex
 		flex-direction: column
@@ -19,24 +20,8 @@
 		gap: 28px
 	&__top
 		animation: scrollToLeft 40s linear infinite
-		@media (max-width: 1024px)
-			animation: scrollToLeft 30s linear infinite
-		@media (max-width: 768px)
-			animation: scrollToLeft 20s linear infinite
-		@media (max-width: 576px)
-			animation: scrollToLeft 10s linear infinite
-		@media (max-width: 425px)
-			animation: scrollToLeft 5s linear infinite
 	&__bottom
 		animation: scrollToRight 40s linear infinite
-		@media (max-width: 1024px)
-			animation: scrollToRight 30s linear infinite
-		@media (max-width: 768px)
-			animation: scrollToRight 20s linear infinite
-		@media (max-width: 576px)
-			animation: scrollToRight 10s linear infinite
-		@media (max-width: 425px)
-			animation: scrollToRight 5s linear infinite
 	&__item
 		padding: 17px 16px
 		border-radius: 90px
@@ -78,7 +63,7 @@
 				margin-left: 70px
 			&::before
 				left: -82px
-				background: url(icons/shield-white.svg) no-repeat center, $lightnessBtnBg
+				background: url('icons/shield-white.svg') no-repeat center, $lightnessBtnBg
 		&_immunity
 			min-width: 375px
 			background: $immunityBtnBg
@@ -89,9 +74,9 @@
 				position: relative
 				margin-left: 70px
 			&_icons_first::before
-				background: url(icons/star-white.svg) no-repeat center, $youngBtnBg
+				background: url('icons/star-white.svg') no-repeat center, $youngBtnBg
 			&_icons_last::before
-				background: url(icons/star-white.svg) no-repeat center, $femininityBtnBg
+				background: url('icons/star-white.svg') no-repeat center, $femininityBtnBg
 		&_femininity
 			min-width: 490px
 			background: $femininityBtnBg
@@ -99,7 +84,7 @@
 				position: relative
 				margin-right: 70px
 			&::after
-				background: url(icons/lightning-white.svg) no-repeat center, $femininityBtnBg
+				background: url('icons/lightning-white.svg') no-repeat center, $femininityBtnBg
 		&_lightness
 			min-width: 235px
 			background: $lightnessBtnBg
@@ -110,4 +95,4 @@
 				position: relative
 				margin-right: 70px
 				&::after
-					background: url(icons/star-white.svg) no-repeat center, $femininityBtnBg
+					background: url('icons/star-white.svg') no-repeat center, $femininityBtnBg

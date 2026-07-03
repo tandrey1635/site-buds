@@ -39,7 +39,7 @@ const swiper = new Swiper('.swiper', {
 
 	},
 
-});
+})
 
 
 export { swiper }

@@ -11,5 +11,3 @@ function showAccordeon(classNameHeader, iconClose){
 
 
 export { showAccordeon }
-
-

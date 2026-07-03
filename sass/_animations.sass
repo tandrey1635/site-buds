@@ -2,14 +2,12 @@
 	0%
 		transform: translateX(0)
 	to
-		transform: translateX(calc(-100% - 20px))
+		transform: translateX(calc(min(0px, -100% + 100vw)))
 
 
 @keyframes scrollToRight
 	0%
 
-		transform: translateX(calc(-100% - 20px))
+		transform: translateX(calc(min(0px, -100% + 100vw)))
 	to
 		transform: translateX(0)
-
-
